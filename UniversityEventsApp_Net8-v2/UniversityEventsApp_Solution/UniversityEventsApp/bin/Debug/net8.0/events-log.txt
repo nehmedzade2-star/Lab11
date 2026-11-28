@@ -1,0 +1,1 @@
+﻿2026-11-28 12:53 | Add Event | Error: Tarix formatı etibarsızdır (Nümunə: 2026-12-25 və ya 2026-12-25 14:00).

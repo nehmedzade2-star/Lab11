@@ -1,0 +1,7 @@
+2026-11-28 12:30 | Add Event | Success
+2026-11-28 12:31 | Add Event | Error: Tədbirin adı boş daxil edilə bilməz.
+2026-11-28 12:32 | Add Event | Error: Maksimum iştirakçı sayı 0-dan böyük olmalıdır.
+2026-11-28 12:33 | Add Event | Error: Tədbirin tarixi keçmiş tarix ola bilməz.
+2026-11-28 12:34 | Find Event | Error: Event not found
+2026-11-28 12:35 | Find Event | Error: Invalid ID format
+2026-11-28 12:36 | List Events | Success

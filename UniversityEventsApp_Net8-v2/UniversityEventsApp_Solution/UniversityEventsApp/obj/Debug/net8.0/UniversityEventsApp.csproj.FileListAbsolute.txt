@@ -1,0 +1,14 @@
+C:\Users\Student\Desktop\UniversityEventsApp_Net8-v2\UniversityEventsApp_Solution\UniversityEventsApp\bin\Debug\net8.0\UniversityEventsApp.exe
+C:\Users\Student\Desktop\UniversityEventsApp_Net8-v2\UniversityEventsApp_Solution\UniversityEventsApp\bin\Debug\net8.0\UniversityEventsApp.deps.json
+C:\Users\Student\Desktop\UniversityEventsApp_Net8-v2\UniversityEventsApp_Solution\UniversityEventsApp\bin\Debug\net8.0\UniversityEventsApp.runtimeconfig.json
+C:\Users\Student\Desktop\UniversityEventsApp_Net8-v2\UniversityEventsApp_Solution\UniversityEventsApp\bin\Debug\net8.0\UniversityEventsApp.dll
+C:\Users\Student\Desktop\UniversityEventsApp_Net8-v2\UniversityEventsApp_Solution\UniversityEventsApp\bin\Debug\net8.0\UniversityEventsApp.pdb
+C:\Users\Student\Desktop\UniversityEventsApp_Net8-v2\UniversityEventsApp_Solution\UniversityEventsApp\obj\Debug\net8.0\UniversityEventsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Desktop\UniversityEventsApp_Net8-v2\UniversityEventsApp_Solution\UniversityEventsApp\obj\Debug\net8.0\UniversityEventsApp.AssemblyInfoInputs.cache
+C:\Users\Student\Desktop\UniversityEventsApp_Net8-v2\UniversityEventsApp_Solution\UniversityEventsApp\obj\Debug\net8.0\UniversityEventsApp.AssemblyInfo.cs
+C:\Users\Student\Desktop\UniversityEventsApp_Net8-v2\UniversityEventsApp_Solution\UniversityEventsApp\obj\Debug\net8.0\UniversityEventsApp.csproj.CoreCompileInputs.cache
+C:\Users\Student\Desktop\UniversityEventsApp_Net8-v2\UniversityEventsApp_Solution\UniversityEventsApp\obj\Debug\net8.0\UniversityEventsApp.dll
+C:\Users\Student\Desktop\UniversityEventsApp_Net8-v2\UniversityEventsApp_Solution\UniversityEventsApp\obj\Debug\net8.0\refint\UniversityEventsApp.dll
+C:\Users\Student\Desktop\UniversityEventsApp_Net8-v2\UniversityEventsApp_Solution\UniversityEventsApp\obj\Debug\net8.0\UniversityEventsApp.pdb
+C:\Users\Student\Desktop\UniversityEventsApp_Net8-v2\UniversityEventsApp_Solution\UniversityEventsApp\obj\Debug\net8.0\UniversityEventsApp.genruntimeconfig.cache
+C:\Users\Student\Desktop\UniversityEventsApp_Net8-v2\UniversityEventsApp_Solution\UniversityEventsApp\obj\Debug\net8.0\ref\UniversityEventsApp.dll
